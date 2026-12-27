@@ -1,0 +1,34 @@
+{
+  "name": "audioforge",
+  "version": "2.1.0",
+  "private": true,
+  "description": "音剪 AudioForge - 离线音频剪辑与音质增强；含桌面工作台、合并版安卓 APK、独立 APK / PWA / 单文件离线版",
+  "scripts": {
+    "test": "node tests/run-tests.js",
+    "test:browser": "node tests/browser-smoke.js",
+    "test:mobile": "node tests/mobile-smoke.js",
+    "test:apk": "node tests/apk-bridge-smoke.js",
+    "test:layout": "node tests/layout-check.js",
+    "test:collapse": "node tests/collapse-smoke.js",
+    "test:host": "node tests/host-bridge-smoke.js",
+    "test:workbench": "node tests/desktop-bridge-smoke.js",
+    "test:workbench:exe": "node tests/workbench-exe-smoke.js",
+    "test:merged": "node tests/merged-apk-smoke.js",
+    "test:all": "node tests/run-tests.js && node tests/browser-smoke.js && node tests/mobile-smoke.js && node tests/apk-bridge-smoke.js && node tests/collapse-smoke.js && node tests/layout-check.js && node tests/host-bridge-smoke.js && node tests/desktop-bridge-smoke.js && node tests/workbench-exe-smoke.js && node tests/merged-apk-smoke.js",
+    "icons": "node tools/make-icons.js",
+    "build:offline": "node tools/build-offline.js",
+    "build:apk": "node tools/build-offline.js && node tools/build-apk.js",
+    "build:merged": "node tools/build-merged-apk.js",
+    "build:workbench": "node tools/build-workbench.js",
+    "build:all": "npm run build:offline && npm run build:apk && npm run build:merged && npm run build:workbench",
+    "serve": "python serve.py"
+  },
+  "keywords": ["audio", "editor", "denoise", "offline", "web-audio", "pwa", "android", "desktop"],
+  "license": "MIT",
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.0"
+  }
+}

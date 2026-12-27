@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">音频提取器</string>
+    <string name="editor_name">剪辑与音质增强</string>
+</resources>
